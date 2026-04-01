@@ -10,3 +10,8 @@ src/*.egg-info/
 # coverage files
 .coverage
 coverage.xml
+
+# local discord webhook secrets
+src/discord/secrets.toml
+src/discord/.sent_ids_genshin.json
+hoyolab-rss-feeds.toml
